@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/estrada6189/ramen-recipe-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 [![reward](https://make.fun/badge/estrada6189/ramen-recipe-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
-## The entry (draft, to be verified)
+## The entry (197 characters, verified)
 
-> Fry garlic and ginger 30 seconds, add 750ml dashi, 2 tbsp miso and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, scallions and a 6.5-minute egg, then crack pepper 12 times.
+> Fry garlic and ginger 30 seconds, add 750ml dashi, 2 tbsp miso and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, scallions and a 6.5-minute egg, then crack pepper 12 times—no more.
 
 One sentence, cookable tonight: the broth is built by frying garlic
 and ginger, then adding dashi seasoned with miso and gochujang as the
@@ -31,7 +31,7 @@ could not win unchanged.
 7. Whisk tahini, soy, rice vinegar and chili oil into 700ml hot mushroom stock, cook noodles 3 minutes, add bok choy, tofu and sesame, and toast the sesame until it pops like tiny applause.
 8. Boil 1L water with 2 stock cubes, garlic powder and ginger, add noodles 2 minutes 30 seconds, stir in peanut butter, soy and sriracha, top with a fried egg and crushed peanuts from the packet you hid from your flatmate. (over gate)
 9. Simmer ginger and garlic in 750ml dashi 8 minutes, whisk in 2 tbsp miso and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, scallions and a 6.5-minute egg, and crack pepper exactly 12 times. (over gate by 5)
-10. **Fry garlic and ginger 30 seconds, add 750ml dashi, 2 tbsp miso and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, scallions and a 6.5-minute egg, then crack pepper 12 times (winner, tightened from 9).**
+10. **Fry garlic and ginger 30 seconds, add 750ml dashi, 2 tbsp miso and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, scallions and a 6.5-minute egg, then crack pepper 12 times—no more (winner, tightened from 9; the final "—no more" was added in revision).**
 
 Pairwise rounds: 1 lost to 7 (700ml and popping sesame beat an
 unmeasured stock); 7 lost to 5 (bonito, kombu and the chipped blue
@@ -55,10 +55,12 @@ for a final twist.
   this sentence alone.
 - Escalation: the closing counted pepper raises the stakes past a
   plain seasoning step — it is a precise, slightly obsessive ritual
-  the reader either obeys or argues with, and it lands last.
+  the reader either obeys or argues with, and "—no more" lands last
+  as a small prohibition with a consequence implied.
 - Revision note: candidate 9 simmered the aromatics for 8 minutes and
   ran 5 characters over; frying for 30 seconds builds the same base
-  faster, reads more tonight-cookable, and frees characters.
+  faster, reads more tonight-cookable, and freed the characters for
+  the final "—no more" (189 → 197 of 200).
 
 ## How it works
 

@@ -12,7 +12,7 @@ from pathlib import Path
 ENTRY = (
     "Fry garlic and ginger 30 seconds, add 750ml dashi, 2 tbsp miso "
     "and 1 tsp gochujang, cook fresh noodles 90 seconds, top with corn, "
-    "scallions and a 6.5-minute egg, then crack pepper 12 times."
+    "scallions and a 6.5-minute egg, then crack pepper 12 times—no more."
 )
 
 
